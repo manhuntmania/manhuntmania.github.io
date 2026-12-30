@@ -13,9 +13,9 @@ $('#main').onclick=e=>{const f=FILES[os];say(`Your download is starting. When it
 if(phone)say('You need a computer to play. Open this page on your Windows PC or Mac.');
 $('#maps').innerHTML=Object.entries(MAPS).map(([k,n])=>`<li><img src="img/map_${k}.webp" alt="" width="720" height="405" loading="lazy"><span>${n}</span></li>`).join('');show();
 /* the kids: they duck when the pointer (or a finger) comes near, and look again when it is gone */
-const KIDS=[[66,654,266,157],[430,660,227,168],[778,681,218,140],[1110,678,242,146],[1450,661,248,159],[1802,664,236,155],[2136,668,258,169],[2493,674,231,154],[2836,651,232,158],[3173,678,245,159],[3528,676,224,155]],W=3840,TOP=650,H=590,scene=$('#scene');
-const kids=KIDS.map(([x,y,w,h],i)=>{const m=new Image();m.src=`img/kid${i}.webp?2`;m.alt='';m.className='kid';m.style.cssText=`left:${x/W*100}%;top:${(y-TOP)/H*100}%;width:${w/W*100}%;--down:92%`;scene.append(m);return{m,x:(x+w/2)/W,y:(y+75-TOP)/H,t:0}});
-{const m=new Image();m.src='img/hedge.webp?2';m.alt='';m.className='hedge';scene.append(m)}
+const KIDS=[[57,654,283,216],[425,660,237,210],[771,680,233,190],[1103,678,255,192],[1442,660,264,210],[1794,664,252,206],[2129,668,272,202],[2485,674,247,196],[2828,651,247,219],[3165,677,261,193],[3520,676,240,174]],DOWN=160,W=3840,TOP=650,H=590,scene=$('#scene');
+const kids=KIDS.map(([x,y,w,h],i)=>{const m=new Image();m.src=`img/kid${i}.webp?3`;m.alt='';m.className='kid';m.style.cssText=`left:${x/W*100}%;top:${(y-TOP)/H*100}%;width:${w/W*100}%;--down:${DOWN/h*100}%`;scene.append(m);return{m,x:(x+w/2)/W,y:(y+75-TOP)/H,t:0}});
+{const m=new Image();m.src='img/hedge.webp?3';m.alt='';m.className='hedge';scene.append(m)}
 const scare=(px,py)=>{const r=scene.getBoundingClientRect(),near=r.width*.045+34;kids.forEach((k,i)=>{if(Math.hypot(px-r.left-k.x*r.width,(py-r.top-k.y*r.height)*.8)<near){k.m.classList.add('down');clearTimeout(k.t);k.t=setTimeout(()=>k.m.classList.remove('down'),900+i%4*230)}})};
 addEventListener('pointermove',e=>scare(e.clientX,e.clientY),{passive:true});addEventListener('pointerdown',e=>scare(e.clientX,e.clientY),{passive:true});
 
