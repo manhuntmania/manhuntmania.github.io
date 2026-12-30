@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manhunt Mania</title>
+<meta name="description" content="Hide and seek after dark, online with up to 12 friends. Download the free playtest for Windows or Mac.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Manhunt Mania">
+<meta property="og:description" content="Hide and seek after dark, online with up to 12 friends. Free playtest for Windows and Mac.">
+<meta property="og:image" content="https://manhuntmania.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css?8">
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="sky" aria-hidden="true"></div>
+  <div class="intro">
+    <h1><span>Manhunt</span><span>Mania</span></h1>
+    <p>Hide and seek after dark, online with up to 12 friends.</p>
+  </div>
+  <div class="scene" id="scene" aria-hidden="true"></div>
+</header>
+
+<main>
+<section class="get" id="download" aria-label="Download">
+  <div class="wrap">
+    <a class="slab big" id="main" href="#start"><span id="mainWord">Download for Windows</span></a>
+    <p class="facts"><span id="size">205 MB</span>, free playtest, version <b id="ver"></b></p>
+    <p><button class="link" id="swap" type="button">Get the Mac version instead</button></p>
+    <p class="note" id="note" role="status" hidden></p>
+  </div>
+</section>
+
+<section class="start" id="start">
+  <div class="wrap">
+    <div class="head"><h2>Get it running</h2>
+      <div class="pick" role="group" aria-label="Your computer"><button type="button" data-os="win">Windows</button><button type="button" data-os="mac">Mac</button></div></div>
+    <ol id="steps"></ol>
+  </div>
+</section>
+
+<section class="modes">
+  <article><img src="img/jailbreak.webp" alt="Two hands opening the padlock on the porch jail while friends wait behind it" width="1500" height="844" loading="lazy"><div><h2>Break your friends out</h2><p>In Jailbreak, seekers come looking with flashlights. If you get caught, you sit in jail until somebody is brave enough to run in and free you.</p></div></article>
+  <article><img src="img/hunter.webp" alt="A pie landing in a kid's face at the carnival" width="1500" height="844" loading="lazy"><div><h2>Pie the right kid</h2><p>In Hunter, your target is hiding in a crowd of about 200. Blend in, get close and throw. Somebody is looking for you, too.</p></div></article>
+  <article><img src="img/infection.webp" alt="Five infected kids glowing green in the back yard" width="1500" height="844" loading="lazy"><div><h2>Don't be It</h2><p>In Infection, one player is It, and everyone they tag joins them. They can see in the dark. You can't.</p></div></article>
+</section>
+
+<section class="maps">
+  <div class="wrap"><h2>Twelve places to hide</h2></div>
+  <ul id="maps" tabindex="0" aria-label="Maps, scroll sideways"></ul>
+</section>
+
+<section class="help">
+  <div class="wrap">
+    <h2>If something goes wrong</h2>
+    <details><summary>A friend can't join</summary><p>You both need the same version. It's at the bottom right of the homepage and should say <b class="v"></b>. If it doesn't, delete the game and download it here again.</p></details>
+    <details><summary>The computer warns you about the game</summary><p>The game is new and not signed yet, so Windows and Mac don't know it. The steps above show how to open it anyway. Only do that for a file you got from this page.</p></details>
+    <details><summary>It crashed or something looked broken</summary><p>Write down what you were doing and send me the log file.</p><p>Windows: <code>%USERPROFILE%\AppData\LocalLow\Manhunt Dev\Manhunt\Player.log</code></p><p>Mac: <code>~/Library/Logs/Manhunt Dev/Manhunt/Player.log</code></p></details>
+    <details><summary>What computer do I need?</summary><p>A Windows PC or a Mac with macOS 12 or newer, a mouse and an internet connection. On an older computer, set Graphics Quality to Low in Settings.</p></details>
+  </div>
+</section>
+</main>
+<footer><a class="slab" href="#download">Download</a></footer>
+<script src="page.js?8"></script>
+</body>
+</html>
